@@ -1,6 +1,6 @@
 # Failed theories and what survived
 
-[Leftover Gulf marks and the rest rival](gulf-rest-rival.md) · +.019 (−.050 to +.089) against moments that had come up and were as quiet. The marks were not reviewed by eye. T-4386's unmatched count on eye-checked encounters stays.
+[T-5546 · Leftover Gulf marks and the rest rival](gulf-rest-rival.md) · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · +.019 (−.050 to +.089) against moments that had come up and were as quiet. The marks were not reviewed by eye. T-4386's unmatched count on eye-checked encounters stays.
 
 [T-5316 · HI03 pulse recovery](hi03-noise.md#equal-alarm-rates-still-lost-pulses) · [#5455](https://github.com/DenisSergeevitch/whales2human/pull/5455) · At 1% background alarms, fixed pulse recovery fell from 546/600 to 26/600.
 

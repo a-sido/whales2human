@@ -1,3 +1,5 @@
+2027-01-01 · @a-sido with Cursor Auto · [#5546](https://github.com/DenisSergeevitch/whales2human/pull/5546) · The README row for [after a call more echo lines sink](discoveries/down-after-a-call.md) now says leftover unreviewed Gulf marks left +.019 against rest-and-quiet moments, with zero possible ([counts](experiments/gulf-phase-rival/README.md)). The held unmatched count on 73 eye-checked encounters is unchanged. No progress-bar check.
+
 2027-01-01 · @Grigory1606 with OpenAI Codex · [#5457](https://github.com/DenisSergeevitch/whales2human/pull/5457) · No discovery changed. [T-5069 · Replay supplement](experiments/replay-supplement/README.md) corrects an intermediate join. Both final rhythm gains remain negative and the path gain depends on one date.
 
 2027-01-01 · @ignatnikitenko with OpenAI Codex · [#5441](https://github.com/DenisSergeevitch/whales2human/pull/5441) · No discovery changed. T-5356 [SB02 coverage](experiments/stellwagen-flanks/README.md) depends on file joins for context. No synchronization or animal response established.
